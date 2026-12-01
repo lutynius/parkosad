@@ -15,6 +15,8 @@ const SET_TRIUMVIRATE_BUTTON = document.getElementById("set-triumvirate-button")
 const SET_LIGHT_BUTTON = document.getElementById("set-light-button") as HTMLButtonElement;
 const SET_DARK_BUTTON = document.getElementById("set-dark-button") as HTMLButtonElement;
 const SET_BLUD_BUTTON = document.getElementById("set-blud-button") as HTMLButtonElement;
+const SET_BREVIPARTYON_BUTTON = document.getElementById("set-brevipartyon-button") as HTMLButtonElement;
+const SET_FOLLICUPARTYON_BUTTON = document.getElementById("set-follicupartyon-button") as HTMLButtonElement;
 const COLORSCHEME_TITLES = document.querySelectorAll(".colorscheme-titles");
 const COLORSCHEME_TO_MAIN_MENU_BUTTON = document.getElementById("colorscheme-to-main-menu-button") as HTMLButtonElement;
 const TRICOLOR_TITLE = document.getElementById("tricolor-title") as HTMLHeadingElement;
@@ -22,6 +24,8 @@ const TRIUMVIRATE_TITLE = document.getElementById("triumvirate-title") as HTMLHe
 const LIGHT_TITLE = document.getElementById("light-title") as HTMLHeadingElement;
 const DARK_TITLE = document.getElementById("dark-title") as HTMLHeadingElement;
 const BLUD_TITLE = document.getElementById("blud-title") as HTMLHeadingElement;
+const BREVIPARTYON_TITLE = document.getElementById("brevipartyon-title") as HTMLHeadingElement;
+const FOLLICUPARTYON_TITLE = document.getElementById("follicupartyon-title") as HTMLHeadingElement;
 
 const CHANGELOG = document.getElementById("changelog") as HTMLDivElement;
 const UPDATELOG_TEXT = document.getElementById("updatelog-text") as HTMLParagraphElement;
@@ -62,6 +66,8 @@ SET_TRIUMVIRATE_BUTTON.addEventListener("click", () => setColorScheme("triumvira
 SET_LIGHT_BUTTON.addEventListener("click", () => setColorScheme("light"));
 SET_DARK_BUTTON.addEventListener("click", () => setColorScheme("dark"));
 SET_BLUD_BUTTON.addEventListener("click", () => setColorScheme("blud"));
+SET_BREVIPARTYON_BUTTON.addEventListener("click", () => setColorScheme("brevipartyon"));
+SET_FOLLICUPARTYON_BUTTON.addEventListener("click", () => setColorScheme("follicupartyon"));
 
 SUBMIT_BUTTON.addEventListener("click", submitAnswer);
 
@@ -285,6 +291,64 @@ function setColorScheme(colorScheme: string): void {
         SCORE.style.color = "black";
         PERCENT.style.color = "black";
     }
+    else if (colorScheme == "brevipartyon"){
+        MAIN_MENU.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "white";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "hotpink";
+        COLORSCHEME_BUTTON.style.backgroundColor = "lime";
+        CHANGELOG_BUTTON.style.backgroundColor = "gold";
+        SET_TRIUMVIRATE_BUTTON.disabled = true;
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        BREVIPARTYON_TITLE.style.color = "black"
+        HEADER.style.backgroundColor = "hotpink";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "lime";
+        FOOTER.style.backgroundColor = "gold";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black"; 
+    }
+    else if (colorScheme == "follicupartyon"){
+        MAIN_MENU.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "white";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "gold";
+        COLORSCHEME_BUTTON.style.backgroundColor = "goldenrod";
+        CHANGELOG_BUTTON.style.backgroundColor = "limegreen";
+        SET_TRIUMVIRATE_BUTTON.disabled = true;
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        BREVIPARTYON_TITLE.style.color = "black"
+        HEADER.style.backgroundColor = "gold";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "goldenrod";
+        FOOTER.style.backgroundColor = "limegreen";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black"; 
+    }
     else {
         console.log("ERROR: String argument in setColorScheme(string) method not valid.")
     }
@@ -362,6 +426,16 @@ const ITERATED: Array<Question> = [];
 
 const BUNCH_OF_DASHES: string = "-------------------------------------------------------------------------------------------------------";
 
+const VERSION_1_4: string = BUNCH_OF_DASHES + `
+
+Verze 1.4 "Colorschemes" - úterý 1.12.2026
+    - Novinky: 
+        - Přidal jsem barevná schémata Brevipartyon a Folikupartyon
+            - Brevipartyon pochází z Namestys 1.5
+            - Folikupartyon z Namestys 1.6
+
+`;
+
 const VERSION_1_3: string = BUNCH_OF_DASHES + `
 
 Verze 1.3 "Nano" - úterý 17. listopadu 2026 (sváteček)
@@ -409,6 +483,7 @@ Verze 1.0 "Release" - středa 4.11.2026
 `;   
 
 const LOG: string = 
+    VERSION_1_4+
     VERSION_1_3+
     VERSION_1_2+
     VERSION_1_1+
