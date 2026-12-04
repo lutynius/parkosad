@@ -32,6 +32,19 @@ button {
     background-color: white;
 }
 
+#note {
+    position: absolute;
+    top: 1%;
+    right: 15%;
+    background-color: red;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+    from {scale: 1;}
+    to {scale: 2;}
+}
+
 #main-menu h1 {
     font-size: 3rem;
 }

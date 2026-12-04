@@ -478,6 +478,9 @@ const BUNCH_OF_DASHES = "-------------------------------------------------------
 const VERSION_1_5 = BUNCH_OF_DASHES + `
  
 Verze 1.5 "Threedom" - pátek 4.12.2026
+
+    - VÝROČÍ JEDEN MĚSÍC!
+
     - Novinky:
         - Přidal jsem TŘI nová barevná schémata:
 
@@ -491,6 +494,10 @@ Verze 1.5 "Threedom" - pátek 4.12.2026
                 
             3. Čajotria 
                 - firebrick, forestgreen, dodgerblue
+
+        - Přidal jsem "1 MĚSÍC!" popisek v hlavním menu
+            - První animace!
+
     - Github:
         - Konečně jsem přidal topicy:
             - quiz, quiz-game, quiz-app, quizapp, quiz-application
