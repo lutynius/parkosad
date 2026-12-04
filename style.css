@@ -137,6 +137,24 @@ button {
 #follicupartyon-color-2 {background-color: goldenrod;}
 #follicupartyon-color-3 {background-color: limegreen;}
 
+/* Modernita: crimson, lime, cyan*/
+/* Archeita: darkred, green, darkblue*/
+/* Teatria: firebrick, forestgreen, dodgerblue*/
+
+/* the threedom: */
+
+#modernita-color-1 {background-color: crimson;}
+#modernita-color-2 {background-color: lime;}
+#modernita-color-3 {background-color: cyan;}
+
+#archeita-color-1 {background-color: darkred;}
+#archeita-color-2 {background-color: green;}
+#archeita-color-3 {background-color: darkblue;}
+
+#teatria-color-1 {background-color: firebrick;}
+#teatria-color-2 {background-color: forestgreen;}
+#teatria-color-3 {background-color: dodgerblue;}
+
 /*----------------------------------------------------------------*/
 
 #changelog {

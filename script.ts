@@ -10,6 +10,8 @@ const COLORSCHEME_BUTTON = document.getElementById("colorscheme-button") as HTML
 const CHANGELOG_BUTTON = document.getElementById("changelog-button") as HTMLButtonElement;
 
 const COLORSCHEME_SETTINGS = document.getElementById("colorscheme-settings") as HTMLDivElement;
+
+// set colorscheme buttons
 const SET_TRICOLOR_BUTTON = document.getElementById("set-tricolor-button") as HTMLButtonElement;
 const SET_TRIUMVIRATE_BUTTON = document.getElementById("set-triumvirate-button") as HTMLButtonElement;
 const SET_LIGHT_BUTTON = document.getElementById("set-light-button") as HTMLButtonElement;
@@ -17,8 +19,14 @@ const SET_DARK_BUTTON = document.getElementById("set-dark-button") as HTMLButton
 const SET_BLUD_BUTTON = document.getElementById("set-blud-button") as HTMLButtonElement;
 const SET_BREVIPARTYON_BUTTON = document.getElementById("set-brevipartyon-button") as HTMLButtonElement;
 const SET_FOLLICUPARTYON_BUTTON = document.getElementById("set-follicupartyon-button") as HTMLButtonElement;
+const SET_MODERNITA_BUTTON = document.getElementById("set-modernita-button") as HTMLButtonElement;
+const SET_ARCHEITA_BUTTON = document.getElementById("set-archeita-button") as HTMLButtonElement;
+const SET_TEATRIA_BUTTON = document.getElementById("set-teatria-button") as HTMLButtonElement;
+
 const COLORSCHEME_TITLES = document.querySelectorAll(".colorscheme-titles");
 const COLORSCHEME_TO_MAIN_MENU_BUTTON = document.getElementById("colorscheme-to-main-menu-button") as HTMLButtonElement;
+
+// colorscheme titles
 const TRICOLOR_TITLE = document.getElementById("tricolor-title") as HTMLHeadingElement;
 const TRIUMVIRATE_TITLE = document.getElementById("triumvirate-title") as HTMLHeadingElement;
 const LIGHT_TITLE = document.getElementById("light-title") as HTMLHeadingElement;
@@ -26,6 +34,9 @@ const DARK_TITLE = document.getElementById("dark-title") as HTMLHeadingElement;
 const BLUD_TITLE = document.getElementById("blud-title") as HTMLHeadingElement;
 const BREVIPARTYON_TITLE = document.getElementById("brevipartyon-title") as HTMLHeadingElement;
 const FOLLICUPARTYON_TITLE = document.getElementById("follicupartyon-title") as HTMLHeadingElement;
+const MODERNITA_TITLE = document.getElementById("modernita-title") as HTMLHeadingElement;
+const ARCHEITA_TITLE = document.getElementById("archeita-title") as HTMLHeadingElement;
+const TEATRIA_TITLE = document.getElementById("teatria-title") as HTMLHeadingElement;
 
 const CHANGELOG = document.getElementById("changelog") as HTMLDivElement;
 const UPDATELOG_TEXT = document.getElementById("updatelog-text") as HTMLParagraphElement;
@@ -68,6 +79,9 @@ SET_DARK_BUTTON.addEventListener("click", () => setColorScheme("dark"));
 SET_BLUD_BUTTON.addEventListener("click", () => setColorScheme("blud"));
 SET_BREVIPARTYON_BUTTON.addEventListener("click", () => setColorScheme("brevipartyon"));
 SET_FOLLICUPARTYON_BUTTON.addEventListener("click", () => setColorScheme("follicupartyon"));
+SET_MODERNITA_BUTTON.addEventListener("click", () => setColorScheme("modernita"));
+SET_ARCHEITA_BUTTON.addEventListener("click", () => setColorScheme("archeita"));
+SET_TEATRIA_BUTTON.addEventListener("click", () => setColorScheme("teatria"));
 
 SUBMIT_BUTTON.addEventListener("click", submitAnswer);
 
@@ -349,6 +363,87 @@ function setColorScheme(colorScheme: string): void {
         SCORE.style.color = "black";
         PERCENT.style.color = "black"; 
     }
+    else if (colorScheme == "modernita"){
+        MAIN_MENU.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "crimson";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "crimson";
+        COLORSCHEME_BUTTON.style.backgroundColor = "lime";
+        CHANGELOG_BUTTON.style.backgroundColor = "cyan";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "crimson";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "lime";
+        FOOTER.style.backgroundColor = "cyan";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "archeita"){
+        MAIN_MENU.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "darkred";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "darkred";
+        COLORSCHEME_BUTTON.style.backgroundColor = "green";
+        CHANGELOG_BUTTON.style.backgroundColor = "darkblue";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "darkred";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "green";
+        FOOTER.style.backgroundColor = "darkblue";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
+    else if (colorScheme == "teatria"){
+        MAIN_MENU.style.backgroundColor = "white";
+        MAIN_MENU_TITLE.style.color = "black";
+        MAIN_MENU_SUBTITLE.style.color = "black";
+        COLORSCHEME_SETTINGS.style.backgroundColor = "firebrick";
+        CHANGELOG.style.backgroundColor = "white";
+        START_BUTTON.style.backgroundColor = "firebrick";
+        COLORSCHEME_BUTTON.style.backgroundColor = "forestgreen";
+        CHANGELOG_BUTTON.style.backgroundColor = "dodgerblue";
+        TRICOLOR_TITLE.style.color = "black";
+        TRIUMVIRATE_TITLE.style.color = "black";
+        LIGHT_TITLE.style.color = "black";
+        DARK_TITLE.style.color = "black";
+        BLUD_TITLE.style.color = "black";
+        HEADER.style.backgroundColor = "firebrick";
+        QUESTION_TEXT.style.color = "black";
+        COPYRIGHT.style.color = "black";
+        MAIN.style.backgroundColor = "forestgreen";
+        FOOTER.style.backgroundColor = "dodgerblue";
+        FOOT_TITLE.style.color = "black";
+        END_RESULTS.style.backgroundColor = "white";
+        END_TITLE.style.color = "black";
+        END_SUBTITLE.style.color = "black";
+        END_LETITLE.style.color = "black";
+        SCORE.style.color = "black";
+        PERCENT.style.color = "black";
+    }
     else {
         console.log("ERROR: String argument in setColorScheme(string) method not valid.")
     }
@@ -426,6 +521,25 @@ const ITERATED: Array<Question> = [];
 
 const BUNCH_OF_DASHES: string = "-------------------------------------------------------------------------------------------------------";
 
+const VERSION_1_5: string = BUNCH_OF_DASHES + `
+ 
+Verze 1.5 "Threedom" - pátek 4.12.2026
+    - Novinky:
+        - Přidal jsem TŘI nová barevná schémata:
+            1. Modenita 
+                - crimson, lime, cyan
+            2. Archeita
+                - darkred, green, darkblue
+            3. Čajotria 
+                - firebrick, forestgreen, dodgerblue
+    - Github:
+        - Konečně jsem přidal topicy:
+            - quiz, quiz-game, quiz-app, quizapp, quiz-application
+            - ostrava, orlova, rychvald, petrvald
+            - parks, parks-and-recreation
+
+`;
+
 const VERSION_1_4: string = BUNCH_OF_DASHES + `
 
 Verze 1.4 "Colorschemes" - úterý 1.12.2026
@@ -483,6 +597,7 @@ Verze 1.0 "Release" - středa 4.11.2026
 `;   
 
 const LOG: string = 
+    VERSION_1_5+
     VERSION_1_4+
     VERSION_1_3+
     VERSION_1_2+
