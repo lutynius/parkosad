@@ -526,10 +526,15 @@ const VERSION_1_5: string = BUNCH_OF_DASHES + `
 Verze 1.5 "Threedom" - pátek 4.12.2026
     - Novinky:
         - Přidal jsem TŘI nová barevná schémata:
+
+            - inspirované Trikolórou
+
             1. Modenita 
                 - crimson, lime, cyan
+
             2. Archeita
                 - darkred, green, darkblue
+                
             3. Čajotria 
                 - firebrick, forestgreen, dodgerblue
     - Github:
